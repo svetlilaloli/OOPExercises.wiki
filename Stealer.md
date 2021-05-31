@@ -69,3 +69,21 @@ NOTE: The order of your output may differ based on your solution logic.
 |Output|
 |------|
 username must be private!<br>get_Id have to be public!<br>set_Password have to be private!
+
+# 3. Mission Private Impossible
+It’s time to see what this hacker you are dealing with aims to do.  Create a method inside your Spy class called - **RevealPrivateMethods(string className)**. Print all private methods in the following format:
+
+**All Private Methods of Class: {className}**<br>
+**Base Class: {baseClassName}**
+
+On the next lines, print found **method’s names** each on a new line. Use **StringBuilder** to concatenate the answer. Don’t change anything in Hacker class! In your Main() method, you should be able to check your program with the current piece of code.
+```c#
+Spy spy = new Spy();
+string result = spy.RevealPrivateMethods("Stealer.Hacker");
+Console.WriteLine(result);
+```
+## Example
+NOTE: The order of your output may differ based on your solution logic.
+|Output|
+|------|
+All Private Methods of Class: Stealer.Hacker<br>Base Class: Object<br>get_Id<br>set_Id<br>set_BankAccountBalance<br>MemberwiseClone<br>Finalize
