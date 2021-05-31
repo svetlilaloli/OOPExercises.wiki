@@ -1,5 +1,5 @@
 # Lab: Reflection and Attributes
-# Stealer
+# 1. Stealer
 Add the Hacker class from the box below to your project.
 ```c#
 public class Hacker
@@ -45,3 +45,27 @@ Console.WriteLine(result);
 |Output|
 |------|
 Class under investigation: Stealer.Hacker<br>username = securityGod82<br>password = mySuperSecretPassw0rd
+
+# 2. High Quality Mistakes
+You are already an expert on High-Quality Code, so you know what kind of access modifiers must be set to the members of a class. You should have noticed that our hacker is not familiar with these concepts.
+
+Create a method inside your Spy class called - **AnalyzeAccessModifiers(string className)**. Check all of the **fields** and **methods** access modifiers. Print on the console all of the mistakes in the format:
+- Fields<br>
+**{fieldName} must be private!**
+- Getters<br>
+**{methodName} have to be public!**
+- Setters<br>
+**{methodName} have to be private!**
+
+Use **StringBuilder** to concatenate the answer. Don’t change anything in Hacker class!
+In your Main() method you should be able to check your program with the current piece of code.
+```c#
+Spy spy = new Spy();
+string result = spy.AnalyzeAccessModifiers("Stealer.Hacker");
+Console.WriteLine(result); 
+```
+## Example
+NOTE: The order of your output may differ based on your solution logic.
+|Output|
+|------|
+username must be private!<br>get_Id have to be public!<br>set_Password have to be private!
