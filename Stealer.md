@@ -46,7 +46,7 @@ Console.WriteLine(result);
 |------|
 Class under investigation: Stealer.Hacker<br>username = securityGod82<br>password = mySuperSecretPassw0rd
 
-# 2. High Quality Mistakes
+# 2. High-Quality Mistakes
 You are already an expert on High-Quality Code, so you know what kind of access modifiers must be set to the members of a class. You should have noticed that our hacker is not familiar with these concepts.
 
 Create a method inside your Spy class called - **AnalyzeAccessModifiers(string className)**. Check all of the **fields** and **methods** access modifiers. Print on the console all of the mistakes in the format:
@@ -87,3 +87,23 @@ NOTE: The order of your output may differ based on your solution logic.
 |Output|
 |------|
 All Private Methods of Class: Stealer.Hacker<br>Base Class: Object<br>get_Id<br>set_Id<br>set_BankAccountBalance<br>MemberwiseClone<br>Finalize
+# 4. Collector
+Use reflection to get all **Hacker**'s methods. Then prepare an algorithm that will recognize which methods are **getters** and **setters**.
+
+Print to console each getter on a new line in the format:<br>
+"**{name} will return {Return Type}**"
+
+Then print all of the setters in the format:<br>
+"**{name} will set field of {Parameter Type}**"
+
+Use StringBuilder to concatenate the answer. Don’t change anything in Hacker class!
+In your Main() method you should be able to check your program with the current piece of code.
+```c#
+Spy spy = new Spy();
+string result = spy.CollectGettersAndSetters("Stealer.Hacker");
+Console.WriteLine(result);
+```
+## Example
+|Output|
+|------|
+get_Password will return System.String<br>get_Id will return System.Int32<br>get_BankAccountBalance will return System.Double<br>set_Password will set field of System.String<br>set_Id will set field of System.Int32<br>set_BankAccountBalance will set field of System.Double
